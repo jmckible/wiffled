@@ -1,0 +1,4 @@
+- content_for :title, @wiki_page.title
+%h1= @wiki_page.title
+= archived_html @wiki_page.body
+%p= link_to "All Wiki Pages", wiki_pages_path

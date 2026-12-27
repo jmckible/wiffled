@@ -1,0 +1,17 @@
+%table.mini_stats
+  - if player.wins.positive?
+    %tr
+      %td.first= player.wins
+      %td= "Win".pluralize(player.wins)
+  - if player.rbis.positive?
+    %tr
+      %td.first= player.rbis
+      %td RBI
+  - if player.home_runs.positive?
+    %tr
+      %td.first= player.home_runs
+      %td HR
+  - if player.average.positive?
+    %tr
+      %td.first= rate player.average
+      %td AVG

@@ -1,17 +1,9 @@
 class WelcomeController < ApplicationController
   def index
-    @announcement = @league.announcements.latest
-    
-    @average = @league.players.sort_by(&:average).reverse.first
-    @home_runs = @league.players.sort_by(&:home_runs).reverse.first
-    @rbi = @league.players.sort_by(&:rbis).reverse.first
-    
-    @wins = @league.players.sort_by(&:wins).reverse.first
-    @ks = @league.players.sort_by(&:ks).reverse.first
-    @era = @league.players.sort_by(&:era).first
-  end
-  
-  def not_found
-    render :nothing=>true, :status=>404
+    @announcement = Announcement.includes(messages: :player).order(id: :desc).first
+    @divisions = Division.order(:name)
+    @photo = Photo.order("RANDOM()").first
+    @players = Player.with_stats.listed.to_a
+    @teams = Team.with_stats.group_by(&:division_id)
   end
 end

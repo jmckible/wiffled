@@ -1,0 +1,39 @@
+service: wiffled
+image: wiffled
+
+servers:
+  web:
+    - dell.hummingbird-ostrich.ts.net
+
+# TLS terminates at Cloudflare; the tunnel forwards to kamal-proxy.
+proxy:
+  host: wiffled.mckible.com
+  app_port: 80
+
+registry:
+  server: dell.hummingbird-ostrich.ts.net:5555
+  username: anonymous
+  password:
+    - KAMAL_REGISTRY_PASSWORD
+
+env:
+  secret:
+    - RAILS_MASTER_KEY
+
+aliases:
+  console: app exec --interactive --reuse "bin/rails console"
+  shell: app exec --interactive --reuse "bash"
+  logs: app logs -f
+
+# No storage volume: the database is seeded into the image and nothing writes to it.
+
+asset_path: /rails/public/assets
+
+builder:
+  arch: amd64
+  driver: docker
+
+ssh:
+  user: jmckible
+  keys_only: true
+  keys: [ "~/.ssh/kamal_deploy" ]

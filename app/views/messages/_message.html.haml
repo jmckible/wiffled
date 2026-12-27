@@ -1,0 +1,4 @@
+.message.clearfix
+  %h3= link_to message.player.name, message.player
+  %p.meta= "#{time_ago_in_words message.created_at} ago"
+  = archived_html message.body

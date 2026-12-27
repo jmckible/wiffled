@@ -1,0 +1,63 @@
+- content_for :title, @team.name
+#Copy
+  %h1= @team.name
+  - if @team.division
+    %h3= "#{@team.division.name} Division"
+  %h3= "Record: #{@team.record}"
+  = simple_format h(@team.bio) if @team.bio
+  - if @team.owner
+    %p
+      Owner:
+      = link_to @team.owner.name, @team.owner
+
+  - if @team.games.any?
+    %h2 Games
+    %table
+      %tr
+        %th Date
+        %th Away
+        %th Home
+        %th Result
+      - @team.games.each do |game|
+        %tr{ class: ("highlight" if game.winner == @team) }
+          %td= game.date.strftime("%B %e")
+          %td= game.away_team.name
+          %td= game.home_team.name
+          %td= link_to game, game_path(game)
+
+  - batters = @players.select { |player| player.starts.any? }
+  - if batters.any?
+    %h2 Hitting Stats
+    %table
+      %tr
+        %th
+        - %w[ AB H D T HR BB SO RBI OBP SLG AVG ].each do |heading|
+          %th= heading
+      - batters.each do |player|
+        %tr
+          %td= link_to player.name, player
+          = render "players/batting", batter: player
+      %tr.total
+        %td Total
+        = render "players/batting", batter: @team
+
+  - if @team.appearances.any?
+    %h2 Pitching Stats
+    %table
+      %tr
+        %th
+        - %w[ IP R H BB K HR ERA WHIP ].each do |heading|
+          %th= heading
+      - batters.each do |player|
+        %tr
+          %td= link_to player.name, player
+          = render "players/pitching", pitcher: player, ks: player.ks, home_runs: player.home_runs_allowed
+      %tr.total
+        %td Total
+        = render "players/pitching", pitcher: @team, ks: @team.ks, home_runs: @team.home_runs_allowed
+
+#Sidebar
+  %h2 Roster
+  %ul.clean
+    - @players.each do |player|
+      %li= link_to player.name, player

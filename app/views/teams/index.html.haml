@@ -1,0 +1,11 @@
+- content_for :title, "Teams"
+- (@divisions.map { |division| [ "#{division.name} Division", division.teams.sort_by(&:name) ] } + [ [ "No Division", @unassigned ] ]).each do |title, teams|
+  - if teams.any?
+    .picture_row
+      %h1= title
+      - teams.each_slice(4) do |group|
+        .picture_row
+          - group.each do |team|
+            .picture_list
+              %h3= link_to team.name, team
+              .no_picture

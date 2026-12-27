@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+
+# Fixed port, clear of the other personal apps.
+exec ./bin/rails server -p 3023 "$@"

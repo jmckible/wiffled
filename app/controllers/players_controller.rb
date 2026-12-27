@@ -1,44 +1,15 @@
 class PlayersController < ApplicationController
-  before_filter :login_required, :only=>[:edit, :update]
-  
-  # GET /players
   def index
-    @players = @league.players
+    @players = Player.includes(:photo, :team).listed
   end
 
-  # GET /players/1
-  def show
-    @player = @league.players.find params[:id]
-  end
-
-  # GET /players/new
   def new
-    @player = @league.players.build
-  end
-  
-  # GET /players/1/edit
-  def edit
-    @player = current_player
   end
 
-  # POST /players
-  def create
-    @player = @league.players.build params[:player]
-    @player.save!
-    self.current_player = @player
-    redirect_to @player
-    PlayerNotifier.deliver_commissioner_notification @player
-  rescue ActiveRecord::RecordInvalid
-    render :action=>:new
+  def show
+    @player = Player.with_stats.find(params[:id])
+    @comments = @player.comments.includes(sender: %i[ photo starts won_games ])
+    @starts = @player.starts.includes(game: %i[ away_team home_team ]).sort_by { |start| start.game ? [ start.game.date, start.game_id ] : [ Date.new(2007, 7, 7), 0 ] }
+    @appearances = @player.appearances.includes(game: %i[ away_team home_team ]).sort_by { |appearance| [ appearance.game.date, appearance.game_id ] }
   end
-  
-  # PUT /players/1
-  def update
-    @player = current_player
-    @player.update_attributes! params[:player]
-    redirect_to @player
-  rescue ActiveRecord::RecordInvalid
-    render :action=>:edit
-  end
-
 end

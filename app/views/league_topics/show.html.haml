@@ -1,0 +1,16 @@
+- content_for :title, @league_topic.title
+%h1= @league_topic.title
+.reply= link_to "All Topics", league_topics_path
+- if @league_topic.messages.any?
+  %table.thread
+    - @league_topic.messages.each do |message|
+      %tr
+        %td.attribution
+          %p
+            %strong= link_to message.player.name, message.player
+          %p= "#{time_ago_in_words message.created_at} ago"
+          = picture_of message.player if message.player.photo
+          = render "players/stats", player: message.player
+        %td.message= archived_html message.body
+- else
+  = render "messages/lost"

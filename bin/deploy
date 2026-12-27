@@ -1,0 +1,23 @@
+#!/bin/bash
+set -e
+
+cd "$(dirname "$0")/.."
+
+# Non-interactive shells never run `mise activate`, so /usr/bin/ruby can win, and it can't see the kamal gem.
+PATH="$(mise where ruby)/bin:$PATH"
+
+git push origin main
+
+# Cue reads production from the newest GitHub deployment whose ref is "main" (.cue.yml), and GitHub
+# records main's head as what deployed, so HEAD has to be that commit.
+[ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ] || { echo "HEAD is not origin/main" >&2; exit 1; }
+
+deployment=$(gh api "repos/{owner}/{repo}/deployments" -f ref=main -f environment=production -f "required_contexts[]" --jq .id)
+mark() { gh api "repos/{owner}/{repo}/deployments/$deployment/statuses" -f state="$1" --silent; }
+
+# Kamal has no hook for a deploy that fails, so the deployment is kept here and not in .kamal/hooks.
+mark in_progress
+trap "mark failure" EXIT
+kamal deploy
+trap - EXIT
+mark success

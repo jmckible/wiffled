@@ -1,0 +1,33 @@
+!!!
+%html{ lang: "en" }
+  %head
+    %meta{ charset: "utf-8" }
+    %meta{ name: "viewport", content: "width=device-width, initial-scale=1" }
+    %meta{ name: "robots", content: "noindex" }
+    %title= "#{content_for(:title) || "NH Wiffle"} « Wiffled"
+    = stylesheet_link_tag :app
+  %body
+    #Header
+      .fixed_width
+        %span#Logo= link_to image_tag("logo.png", alt: "Wiffled"), root_path
+        #LoginBox
+          %p
+            %strong= link_to "Login", login_path
+    %ul#Navigation
+      %li.first= link_to "Forum", forum_path
+      %li= link_to "Announcements", announcements_path
+      %li= link_to "Wiki", wiki_pages_path
+      %li= link_to "Pictures", pictures_path
+      %li= link_to "Players", players_path
+      %li= link_to "Teams", teams_path
+      %li= link_to "Games", games_path
+      %li= link_to "Standings", standings_path
+      %li.strong= link_to "Sign Up", new_player_path
+    #Content.clearfix
+      = yield
+    #Footer
+      All images and design are © 2007 Corkboard, Inc.
+      %br
+      The 2007 season, rebuilt from the
+      = succeed "." do
+        = link_to "Internet Archive", "https://web.archive.org/web/20080509042731/http://wiffled.com/"

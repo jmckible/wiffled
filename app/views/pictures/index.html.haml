@@ -1,0 +1,11 @@
+- content_for :title, "Pictures"
+%h1 Pictures
+%p
+  From the
+  = succeed "." do
+    = link_to "Flickr group", "https://www.flickr.com/groups/wiffled/"
+- @photos.each do |photographer, photos|
+  %h2= "Photos by #{photographer}"
+  .gallery
+    - photos.each do |photo|
+      = link_to image_tag(photo.thumbnail, alt: photo.title.to_s, title: photo.title, loading: "lazy"), asset_path(photo.image)

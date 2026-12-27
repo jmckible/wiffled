@@ -1,0 +1,54 @@
+- content_for :title, @game.to_s
+%h1= "#{@game.away_team.name} vs. #{@game.home_team.name}"
+%h3= @game.date.strftime("%B %e, %Y")
+%table.stats
+  %tr
+    %th
+    - 1.upto(5) do |inning|
+      %th= inning
+    %th.strong Runs
+  - [ [ @game.away_team, @game.away_innings, @game.away_score ], [ @game.home_team, @game.home_innings, @game.home_score ] ].each do |team, innings, score|
+    %tr{ class: ("highlight" if @game.winner == team) }
+      %td= link_to team.name, team
+      - innings.each do |runs|
+        %td= runs
+      %td.strong= score
+
+- { "Win" => @game.winning_pitcher, "Loss" => @game.losing_pitcher, "Save" => @game.save_pitcher }.compact.each do |label, pitcher|
+  %p
+    = succeed ": #{pitcher.name}" do
+      %strong= label
+
+- @game.teams.each do |team|
+  - starts = @game.starts.select { |start| start.team_id == team.id }
+  - appearances = @game.appearances.select { |appearance| appearance.team_id == team.id }
+  - if starts.any? || appearances.any?
+    %h2= team.name
+  - else
+    %h2= team.name
+    %p.meta Played as Busch League. The stat lines for this side were lost.
+  - if starts.any?
+    %table.stats
+      %tr
+        %th
+        - [ "At Bats", "Singles", "Doubles", "Triples", "Home Runs", "Walks", "Strike Outs", "RBI" ].each do |heading|
+          %th= heading
+      - starts.each do |start|
+        %tr
+          %td= link_to start.player.name, start.player
+          - Batting::STATS.each do |stat|
+            %td= start[stat]
+  - if appearances.any?
+    %table.stats
+      %tr
+        %th
+        - [ "IP", "Runs", "Hits", "Walks", "Strike Outs", "Home Runs", "ERA" ].each do |heading|
+          %th= heading
+      - appearances.each do |appearance|
+        %tr
+          %td= link_to appearance.player.name, appearance.player
+          %td= appearance.innings_pitched
+          - %i[ runs hits walks strike_outs home_runs ].each do |stat|
+            %td= appearance[stat]
+          %td= rate appearance.era
+%p= link_to "Back", games_path

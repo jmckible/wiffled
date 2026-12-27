@@ -1,0 +1,22 @@
+- content_for :title, "Sign Up"
+%h1 Sign Up
+%p.red The league played its last game in 2007, so sign ups are closed.
+%fieldset.closed{ disabled: true }
+  - [ "First name", "Last name", "Email" ].each do |label|
+    %p
+      %label
+        = label
+        %br
+        %input{ type: "text", size: 30 }
+  %p
+    %label
+      Prospective owner
+      %input{ type: "checkbox" }
+  - [ "Password", "Password confirmation" ].each do |label|
+    %p
+      %label
+        = label
+        %br
+        %input{ type: "password", size: 30 }
+  %p
+    %input{ type: "submit", value: "Sign up" }

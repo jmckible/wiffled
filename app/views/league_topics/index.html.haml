@@ -1,0 +1,13 @@
+- content_for :title, "Forum"
+%h1 General Discussion
+%p.meta Threads in bold were archived. For the rest, only the title survives.
+%table
+  %tr
+    %th
+    %th Author
+    %th Last Reply
+  - @league_topics.each do |topic|
+    %tr
+      %td.title{ class: ("strong" if topic.messages.any?) }= link_to topic.title, topic
+      %td.author= topic.player&.name
+      %td.last_reply= [ "#{time_ago_in_words topic.replied_at} ago", topic.last_replier&.name ].compact.join(" by ")

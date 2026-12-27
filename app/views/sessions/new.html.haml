@@ -1,0 +1,16 @@
+- content_for :title, "Log In"
+%h1 Log In
+%p.red The site is read-only now, so there's nothing to log in to.
+%fieldset.closed{ disabled: true }
+  %p
+    %label
+      Email
+      %br
+      %input{ type: "text" }
+  %p
+    %label
+      Password
+      %br
+      %input{ type: "password" }
+  %p
+    %input{ type: "submit", value: "Log in" }

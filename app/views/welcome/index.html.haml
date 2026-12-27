@@ -1,0 +1,52 @@
+#Copy
+  %h2 Thanks for a great season!
+  %p Welcome to Wiffled, the home of New Hampshire's premiere Wiffle ball league.  We had a great innagrual season in 2007 with eight competitive teams.  The playoffs took place August 25 at Rollins Park in Concord.  Upper Deck faced off against The Deadsox for the Granite Division pennant and continued their undefeated streak.  The Screwdrivers edged out We Got Game in the Moose Division.
+  %p In the championship game, Upper Deck and The Screwdrivers faced off in a real nail biter.  The Screwdrivers held a lead through five innings and looked to give Upper Deck their first loss of the year.  In dramatic fashion, Kirk Binning took The Screwdrivers' closer Sean Foster deep to force the first extra inning game of the season.  After blowing the save, Sean came back with a home run of his own to lock up the championship for The Screwdrivers.
+  %p
+    We'll be back for more Wiffle ball excitement in 2008.  If you'd like to get involved,
+    = succeed "." do
+      = link_to "sign up now", new_player_path
+    If you've got any questions, stop by
+    = link_to "the forum", forum_path
+    and we'll help you out.
+
+  #LeaderBoard.clearfix
+    %h2 League Leaders
+    .leaders.clearfix
+      - @players.max_by(&:average).then do |player|
+        = render "leader", title: "Average", player:, value: rate(player.average)
+      - @players.max_by(&:home_runs).then do |player|
+        = render "leader", title: "Home Runs", player:, value: player.home_runs
+      - @players.max_by(&:rbis).then do |player|
+        = render "leader", title: "RBI", player:, value: player.rbis
+    .leaders.clearfix
+      - @players.max_by(&:wins).then do |player|
+        = render "leader", title: "Wins", player:, value: player.wins
+      - @players.max_by(&:ks).then do |player|
+        = render "leader", title: "Strike Outs", player:, value: player.ks
+      - @players.min_by(&:era).then do |player|
+        = render "leader", title: "ERA", player:, value: rate(player.era)
+
+  - if @announcement
+    #Announcement
+      %h2 From the Desk of the Commissioner
+      %h3= link_to @announcement.title, @announcement
+      %p.meta= @announcement.created_at.strftime("%B %e, %Y")
+      - if message = @announcement.messages.first
+        = archived_html message.body
+
+#Sidebar
+  = render "welcome/sidebar_photo", photo: @photo
+  %h1= link_to "Sign Up", new_player_path, class: "red"
+  - @divisions.each do |division|
+    %h2= "#{division.name} Division"
+    %table
+      %tr
+        %th Name
+        %th Wins
+        %th Loses
+      - @teams.fetch(division.id, []).sort_by { |team| [ -team.rating, team.losses ] }.each do |team|
+        %tr
+          %td= link_to team.name, team
+          %td= team.wins
+          %td= team.losses

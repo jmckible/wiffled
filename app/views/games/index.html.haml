@@ -1,0 +1,16 @@
+- content_for :title, "Games"
+%h1 2007 Season Games
+- @games.each do |date, games|
+  %h3= date.strftime("%B %e, %Y")
+  %table.game_results
+    %tr
+      - [ "Away", "Home", "Result", "Winning Pitcher", "Losing Pitcher", "Save" ].each do |heading|
+        %th= heading
+    - games.each do |game|
+      %tr
+        - game.teams.each do |team|
+          %td{ class: ("strong" if game.winner == team) }= team.name
+        %td= link_to game, game_path(game)
+        - [ game.winning_pitcher, game.losing_pitcher ].each do |pitcher|
+          %td= "#{pitcher.name} (#{pitcher.wins(date)}-#{pitcher.losses(date)})" if pitcher
+        %td= "#{game.save_pitcher.name} (#{game.save_pitcher.saves(date)})" if game.save_pitcher

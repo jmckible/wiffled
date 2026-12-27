@@ -1,0 +1,8 @@
+bot: jmckible-cue[bot]
+
+environments:
+  production:
+
+gates: [ signoff ]
+
+sessions: [ build, build-item, finish, read, task ]

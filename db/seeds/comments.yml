@@ -1,0 +1,232 @@
+---
+- id: 1
+  player_id: 6
+  sender_id: 1
+  body: eat it
+  created_at: 2007-04-25 19:08:01.000000000 Z
+- id: 2
+  player_id: 1
+  sender_id: 18
+  body: jordan is really crazy when it comes to wiffle ball...hence the squinty eye.
+  created_at: 2007-04-25 19:30:33.000000000 Z
+- id: 3
+  player_id: 1
+  sender_id: 8
+  body: A challenger appears.
+  created_at: 2007-04-26 02:54:25.000000000 Z
+- id: 4
+  player_id: 1
+  sender_id: 11
+  body: Yeah, I got a team together. No name yet
+  created_at: 2007-05-04 21:22:11.000000000 Z
+- id: 5
+  player_id: 1
+  sender_id: 10
+  body: |-
+    hey boss, whatchu think. i may make us some shirts with this
+    <a href=http://topbunkmedia.com/video/mammoth1.gif">tshirt</a>
+  created_at: 2007-05-29 19:33:16.000000000 Z
+- id: 6
+  player_id: 1
+  sender_id: 33
+  body: Hey I'm getting a team together so far my only other player is Randy Osborne and he is signed up and im working on getting a few more i will let ya know
+  created_at: 2007-06-10 17:59:47.000000000 Z
+- id: 7
+  player_id: 1
+  sender_id: 32
+  body: hey i got a team
+  created_at: 2007-06-10 18:02:51.000000000 Z
+- id: 8
+  player_id: 1
+  sender_id: 32
+  body: that comment from randy was actually from me i just forgot that he was logged in mybad so really im the one with the team and hes the one on it so far srry bout that
+  created_at: 2007-06-10 18:03:37.000000000 Z
+- id: 9
+  player_id: 1
+  sender_id: 32
+  body: |-
+    yeah im pretty sure i can i need at least one more and i dont think it will be a problem. I will let you know when i get the rest of them and our team name will be the wizards of wiffle. so yeah i will just let u know about the other teamates when i get them
+
+    thanks
+  created_at: 2007-06-10 22:12:51.000000000 Z
+- id: 10
+  player_id: 1
+  sender_id: 32
+  body: "do you know what time the games will be at on saturday cuz i need to know so i can take work off \n\nthanks"
+  created_at: 2007-06-17 00:49:50.000000000 Z
+- id: 11
+  player_id: 1
+  sender_id: 11
+  body: Team America will not be attending the next event (07/07/07) because of a camping trip.
+  created_at: 2007-06-28 20:41:10.000000000 Z
+- id: 12
+  player_id: 1
+  sender_id: 38
+  body: Im just checking in but what would you say is a good amount of players to have on a team and where are the games next weekend
+  created_at: 2007-06-29 21:04:11.000000000 Z
+- id: 13
+  player_id: 1
+  sender_id: 8
+  body: Soooo... The header bg gets silly at 1600px (+/-) wide and some user profile homepage URLs are relative rather than absolute (though I noticed yours doesn't suffer said bug :p).  I will add the pictures to the Flickr group; I've seen some simple drop-in widgets that could make for a nifty mash-up picture page.  Just my $0.03, but I'll need change for a dollar.
+  created_at: 2007-06-30 06:00:07.000000000 Z
+- id: 14
+  player_id: 1
+  sender_id: 8
+  body: |-
+    I just meant it doesn't tile smoothly at screen resolutions beyond 1600px wide... But now that I'm pondering the philosophical implications: through your design choices you've obviously made the observation that people are most likely to mess up when stretched too thin (wide) and yet many can still deliver under pressure (height).  The clouds remind us all what clouds look like, particularly when viewed at a small size through an electronic display device; and in the end, isn't that what life is?  Just a display device?
+
+    Thank you for sending us the deeper messages.
+  created_at: 2007-07-04 00:02:56.000000000 Z
+- id: 15
+  player_id: 1
+  sender_id: 44
+  body: I definitely will have a team for Saturday at 1. Ill get you a team name shortly. When My teammates join the league and the website, how do I first create my team, and how will they join the team? Thank You for your patience and help
+  created_at: 2007-07-04 01:35:39.000000000 Z
+- id: 16
+  player_id: 1
+  sender_id: 44
+  body: I no i read this somewhere, but how is this league going to work? 2 divisions? playoffs at the end? Also is it every weekend? And is there going to be an actual schedule after you figure out how many teams there will be? Sorry to be a pain, but i have to know all the pretty little details sooner rather than later
+  created_at: 2007-07-04 02:07:04.000000000 Z
+- id: 17
+  player_id: 1
+  sender_id: 44
+  body: We have a team Name. Its Upper Deck. So hopefully we can set things up and i can put my people on my team. Thanks alot see ya saturday
+  created_at: 2007-07-05 04:45:18.000000000 Z
+- id: 18
+  player_id: 1
+  sender_id: 56
+  body: Is there an age requirement like you hafta be over a certain age?
+  created_at: 2007-07-05 18:01:35.000000000 Z
+- id: 19
+  player_id: 1
+  sender_id: 44
+  body: Now this league is slow pitch right...
+  created_at: 2007-07-06 05:14:34.000000000 Z
+- id: 20
+  player_id: 1
+  sender_id: 44
+  body: How wide is the field? Ive seen some different sized fields when it comes to wideness. How wide is the field
+  created_at: 2007-07-06 15:48:54.000000000 Z
+- id: 21
+  player_id: 1
+  sender_id: 63
+  body: can you still make a team or is it to late?
+  created_at: 2007-07-06 15:54:24.000000000 Z
+- id: 22
+  player_id: 1
+  sender_id: 48
+  body: How Wide Is The Field?
+  created_at: 2007-07-06 21:11:02.000000000 Z
+- id: 23
+  player_id: 1
+  sender_id: 44
+  body: So When are you going to like post the stats?
+  created_at: 2007-07-08 02:40:16.000000000 Z
+- id: 24
+  player_id: 1
+  sender_id: 44
+  body: How do you take a person off of a team on the website... Alex T isn't on our team and skylar  murphy is, he is going to join the website soon... Also I was on one of teamates computers so my name is logged in on his computer, so if I say anything rude or demand anything, that is them not me. Good game today!!!
+  created_at: 2007-07-08 03:34:30.000000000 Z
+- id: 25
+  player_id: 1
+  sender_id: 48
+  body: when are you going to post the stats?
+  created_at: 2007-07-08 04:38:39.000000000 Z
+- id: 26
+  player_id: 1
+  sender_id: 44
+  body: |-
+    If we screwed up our player cards we are sorry. This is how it went.
+    1st game- You took score and stats so it is all right.
+    2nd game. Skylar pitched 1 and 2, Kirk pitched 3 and Kris pitched 4 and 5.
+    3rd game. Kirk pitched 1 and 2. Skylar pitched 3 and 4, and Kris pitched 5
+    When teams were up to bat, we were a little confused. Whatever horizontal row the batter  was on that was there row. Like  first at bat went in the 1st spot then second and then third bat appearance. We didn't put them in innings. Were we supposed to? All the players rbi's are on there by little dots on the corners of there at bat or there is a number. Sorry if we totally screwed up... At least we tried
+  created_at: 2007-07-08 14:30:00.000000000 Z
+- id: 27
+  player_id: 1
+  sender_id: 62
+  body: Are there going to be offensive stats as well...or is that in the process?
+  created_at: 2007-07-09 20:02:06.000000000 Z
+- id: 28
+  player_id: 1
+  sender_id: 32
+  body: About the sponser and the banner my dad said like with a discount tyhat he might be able to get it wouyld be about 160 dollars for a quality banner he said with a sponser it would be easier to pay for that the most i got out of him so far
+  created_at: 2007-07-09 21:11:35.000000000 Z
+- id: 29
+  player_id: 1
+  sender_id: 62
+  body: Well batting is fine for me...I got rocked when I pitched u can leave that out.
+  created_at: 2007-07-09 21:41:48.000000000 Z
+- id: 30
+  player_id: 1
+  sender_id: 70
+  body: Yeah im friends with connor and blizzle
+  created_at: 2007-07-13 01:18:43.000000000 Z
+- id: 31
+  player_id: 1
+  sender_id: 64
+  body: Hey man.....David Andrews, Kevin Bolstridge and I are a team. We played for Busch League last week, but we are going to be are own team next week. Im sure you remember us from saturday....
+  created_at: 2007-07-13 19:59:02.000000000 Z
+- id: 32
+  player_id: 1
+  sender_id: 64
+  body: Alrite our team name is going to be We Got Game.
+  created_at: 2007-07-14 16:09:40.000000000 Z
+- id: 33
+  player_id: 1
+  sender_id: 59
+  body: Sorry I missed last weekend I had some family things going on but when is the next tournament so that I can be there.
+  created_at: 2007-07-14 17:20:40.000000000 Z
+- id: 34
+  player_id: 1
+  sender_id: 48
+  body: when are you gunna post all of the stats?
+  created_at: 2007-07-22 03:47:25.000000000 Z
+- id: 35
+  player_id: 1
+  sender_id: 48
+  body: umm are you putting our stats up against the dominators?
+  created_at: 2007-07-22 06:54:57.000000000 Z
+- id: 36
+  player_id: 1
+  sender_id: 44
+  body: I have 4 home runs. I hit two aginst we got game and one against the dominators, and i had one two weeks ago.
+  created_at: 2007-07-22 17:22:34.000000000 Z
+- id: 37
+  player_id: 1
+  sender_id: 68
+  body: i also have a couple more homers and a bunch of more rbi's.you have to keep the stats the way they are for the games already played.you cant take away at bats now.its done with.now make the rule
+  created_at: 2007-07-23 14:24:54.000000000 Z
+- id: 38
+  player_id: 1
+  sender_id: 47
+  body: hey umm u didnt give me the other homerun tht i hit against we got game, cuz there is only recorded 14 runs, but we have 15, i hit a homerun if you could plzzz put tht up i would appreciate it
+  created_at: 2007-07-23 16:14:41.000000000 Z
+- id: 39
+  player_id: 1
+  sender_id: 48
+  body: tht hr message you just got from kris was from me, i just didnt know i was signed on his name so if you could plzz give me tht hr i would appreciate it, nd if you dont believe me, ask 1 of the kids from we got game the kevin kid went to catch it, and it like bounced off his face   lol
+  created_at: 2007-07-23 16:17:25.000000000 Z
+- id: 40
+  player_id: 1
+  sender_id: 62
+  body: actually it was off my hand..but yes it was a homerun none the less...and i pitched a scoreless first inning and that wasnt counted in my stats only the horrible second..
+  created_at: 2007-07-23 18:38:56.000000000 Z
+- id: 41
+  player_id: 1
+  sender_id: 16
+  body: |-
+    When are you going to put the stats up for this week?
+
+    Sorry, thought I would try and beat the rush.
+  created_at: 2007-08-03 17:45:24.000000000 Z
+- id: 42
+  player_id: 1
+  sender_id: 53
+  body: I just noticed the score to our game against WoW is wrong, we must have forgotten to mark the final score, but if you compair the RBIs you'll notice we scored 8 runs in the last inning to make it 19-14 our win.
+  created_at: 2007-08-06 14:15:51.000000000 Z
+- id: 43
+  player_id: 1
+  sender_id: 69
+  body: hey jordan sorry we have missed the past few weeks i have been really busy and havnt been ableto talk to anybody.  Our team wont be ableto make it any more this summer but i hope to play next year thanks.
+  created_at: 2007-08-19 20:50:24.000000000 Z

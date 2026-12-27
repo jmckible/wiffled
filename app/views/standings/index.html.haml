@@ -1,0 +1,26 @@
+- content_for :title, "Standings"
+- @divisions.each do |division|
+  %h1= "#{division.name} Division"
+  %table.standings
+    %tr
+      - %w[ Name Wins Loses Runs AVG RA ].each do |heading|
+        %th= heading
+    - @teams.fetch(division.id, []).sort_by { |team| [ -team.rating, team.losses ] }.each do |team|
+      %tr
+        %td= link_to team.name, team
+        %td= team.wins
+        %td= team.losses
+        %td= team.runs
+        %td= rate team.average
+        %td= team.runs_allowed
+
+%h1 Hitting Stats
+= render "leaders", title: "Average", players: @players.max_by(5, &:average), columns: { "Average" => :average, "OBP" => :obp, "Slugging" => :slugging, "At Bats" => :at_bats }
+= render "leaders", title: "RBI", players: @players.max_by(5, &:rbis), columns: { "RBI" => :rbis, "At Bats" => :at_bats, "Hits" => :hits, "Average" => :average }
+= render "leaders", title: "Home Runs", players: @players.max_by(5, &:home_runs), columns: { "Home Runs" => :home_runs, "Singles" => :singles, "Doubles" => :doubles, "Triples" => :triples, "Walks" => :walks }
+
+%h1 Pitching Stats
+= render "leaders", title: "Wins", players: @players.max_by(5, &:wins), columns: { "Wins" => :wins, "Loses" => :losses, "ERA" => :era, "WHIP" => :whip }
+= render "leaders", title: "ERA", players: @players.min_by(5, &:era), columns: { "ERA" => :era, "Wins" => :wins, "Loses" => :losses, "Saves" => :saves, "WHIP" => :whip }
+= render "leaders", title: "Strike Outs", players: @players.max_by(5, &:ks), columns: { "Ks" => :ks, "Wins" => :wins, "Loses" => :losses, "Saves" => :saves, "ERA" => :era, "WHIP" => :whip }
+= render "leaders", title: "Saves", players: @players.max_by(5, &:saves), columns: { "Saves" => :saves, "ERA" => :era, "WHIP" => :whip }

@@ -1,0 +1,837 @@
+---
+- id: 1
+  name: Jordan McKible
+  position: 54
+  team_id: 2
+  photo_id: 755824444
+  bats: Right
+  throws: Right
+  pitches: Gyroball (seriously)
+  hometown: Bow, NH
+  homepage: http://jordan.mckible.com
+  bio: Jordan is the league founder and is still trying to learn how to throw strikes consistently.  Don't let his off speed pitches fool you - Jim says they are terrible, but they always pay off in the clutch.
+- id: 2
+  name: Scott DePiero
+  position: 23
+  team_id: 2
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 3
+  name: Chris Jarmak
+  position: 37
+  team_id: 4
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 8
+  name: James Cusano
+  position: 18
+  team_id: 4
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 10
+  name: Cameron Audet
+  position: 1
+  team_id: 2
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 11
+  name: The Rebe Rocket
+  position: 67
+  team_id: 3
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 12
+  name: Chrissy Colantuoni
+  position: 15
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 13
+  name: Brendan Bly
+  position: 6
+  team_id: 1
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 14
+  name: Matt McKible
+  position: 55
+  team_id: 1
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 15
+  name: Connor McDonough
+  position: 51
+  team_id: 1
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 16
+  name: Jim Dyke
+  position: 26
+  team_id: 4
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 17
+  name: Greg Grappone
+  position: 32
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 18
+  name: L L
+  position: 40
+  team_id: 2
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 19
+  name: Jarod Cain
+  position: 9
+  team_id: 6
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 20
+  name: Dan Howard
+  position: 34
+  team_id: 1
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 21
+  name: Rob Jaques
+  position: 36
+  team_id: 6
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 22
+  name: Joshua Cantara
+  position: 10
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 23
+  name: Gary McKible
+  position: 52
+  team_id: 5
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 24
+  name: Ronda McKible
+  position: 56
+  team_id: 5
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 25
+  name: Eric Dyke
+  position: 25
+  team_id: 4
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 26
+  name: Dosu Kinuta
+  position: 38
+  team_id: 3
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 27
+  name: Mike Columbare
+  position: 16
+  team_id: 3
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 28
+  name: Gary Hoffman
+  position: 33
+  team_id: 7
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 29
+  name: Drew Lemay
+  position: 42
+  team_id: 5
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 30
+  name: Eli Mishkit
+  position: 61
+  team_id: 1
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 31
+  name: Jamie McKible
+  position: 53
+  team_id: 2
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 32
+  name: Rob Emmett
+  position: 27
+  team_id: 7
+  photo_id: 690422942
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 33
+  name: Randy Osborne
+  position: 63
+  team_id: 7
+  photo_id: 605707363
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 34
+  name: Joe Mangum
+  position: 46
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 35
+  name: Dominic Biscardi
+  position: 5
+  team_id: 7
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 36
+  name: Matt Gatzke
+  position: 31
+  team_id: 5
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 37
+  name: Bryan Caruso
+  position: 13
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 38
+  name: Ryan Stoddard
+  position: 71
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 39
+  name: Mike Milbury
+  position: 59
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 40
+  name: Tim Carson
+  position: 12
+  team_id: 8
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 41
+  name: John Masellis
+  position: 49
+  team_id: 8
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 42
+  name: Ridgely Mauck
+  position: 50
+  team_id: 8
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 43
+  name: Charlie Smith
+  position: 70
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 44
+  name: Kirk Binning Jr.
+  position: 4
+  team_id: 9
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 45
+  name: Ryan McLeod
+  position: 58
+  team_id: 2
+  photo_id: 754941221
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 46
+  name: Nigel Lodge
+  position: 43
+  team_id: 9
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 47
+  name: Kris Dumont
+  position: 24
+  team_id: 9
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 48
+  name: Micah Miner
+  position: 60
+  team_id: 9
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 49
+  name: Carolyn Martin
+  position: 47
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 50
+  name: Jeff Martin
+  position: 48
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 51
+  name: Rick Pearl
+  position: 65
+  team_id: 5
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 52
+  name: Michele Pearl
+  position: 64
+  team_id: 5
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 53
+  name: Ian Carson
+  position: 11
+  team_id: 8
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 55
+  name: Josh Cook
+  position: 17
+  team_id: 7
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 56
+  name: Sean Banks
+  position: 2
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 57
+  name: gordon tingley
+  position: 74
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 58
+  name: Alex Thibodeau
+  position: 72
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 59
+  name: Josh Brien
+  position: 8
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 60
+  name: jordan dahl
+  position: 19
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 62
+  name: Kevin Bolstridge
+  position: 7
+  team_id: 11
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 63
+  name: David Andrews
+  position: 0
+  team_id: 11
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 64
+  name: shane roberge
+  position: 69
+  team_id: 11
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 65
+  name: Myles McLeod
+  position: 57
+  team_id: 2
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 66
+  name: Darren Benoit
+  position: 3
+  team_id: 5
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 67
+  name: Sean Foster
+  position: 29
+  team_id: 4
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 68
+  name: Skylar Murphy
+  position: 62
+  team_id: 9
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 69
+  name: Andy Wardwell
+  position: 75
+  team_id: 10
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 70
+  name: Eric Fortin
+  position: 28
+  team_id: 1
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 71
+  name: Alex Thibodeau
+  position: 73
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 72
+  name: Austin Lord
+  position: 44
+  team_id: 7
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 73
+  name: Jason Richardson
+  position: 68
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 74
+  name: ANDREW HUNTER
+  position: 35
+  team_id: 1
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 75
+  name: Sean Malone
+  position: 45
+  team_id: 10
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 76
+  name: Stephan Kjellander
+  position: 39
+  team_id: 10
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 77
+  name: Aaron Phillips
+  position: 66
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 78
+  name: lane lantas
+  position: 41
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 79
+  name: Travis Clack
+  position: 14
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 80
+  name: robert daignault
+  position: 20
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 81
+  name: robert daignault
+  position: 21
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 82
+  name: robert daignault
+  position: 22
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:
+- id: 83
+  name: Scott Gaffney
+  position: 30
+  team_id:
+  photo_id:
+  bats:
+  throws:
+  pitches:
+  hometown:
+  homepage:
+  bio:

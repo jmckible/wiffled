@@ -1,0 +1,8 @@
+- content_for :title, @announcement.title
+%h1= @announcement.title
+%p.meta= @announcement.created_at.strftime("%B %e, %Y")
+- if @announcement.messages.any?
+  = render @announcement.messages
+- else
+  = render "messages/lost"
+%p= link_to "All Announcements", announcements_path

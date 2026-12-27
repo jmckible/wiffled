@@ -1,59 +1,11 @@
 class GamesController < ApplicationController
-  before_filter :load_season
-  before_filter :login_required, :except=>[:index, :show]
-  before_filter :commissioner_required, :except=>[:index, :show]
-  
-  # GET /season/2007/games
   def index
-    @games = @season.games.find :all
+    pitcher = { winning_pitcher: :won_games, losing_pitcher: :lost_games, save_pitcher: :saved_games }
+    @games = Game.includes(:away_team, :home_team, winning_pitcher: %i[ won_games lost_games ], losing_pitcher: %i[ won_games lost_games ], save_pitcher: pitcher[:save_pitcher])
+      .sort_by { |game| [ game.home_team.name, game.away_team.name, game.id ] }.group_by(&:date).sort.reverse
   end
 
-  # GET /season/2007/games/1
   def show
-    @game = @season.games.find params[:id]
-  end
-
-  # GET /season/2007/games/new
-  def new
-    @game = @season.games.build
-  end
-
-  # GET /season/2007/games/1/edit
-  def edit
-    @game = @season.games.find params[:id]
-  end
-
-  # POST /season/2007/games
-  def create
-    @game = @season.games.build params[:game]
-    @game.home_line_score.update_attributes! params[:home_line_score]
-    @game.away_line_score.update_attributes! params[:away_line_score]
-    @game.save!
-    redirect_to season_game_path(@season, @game)
-  rescue ActiveRecord::RecordInvalid
-    render :action=>:new
-  end
-
-  # PUT /season/2007/games/1
-  def update
-    @game = @season.games.find params[:id]
-    @game.home_line_score.update_attributes! params[:home_line_score]
-    @game.away_line_score.update_attributes! params[:away_line_score]
-    @game.update_attributes! params[:game]
-    redirect_to season_game_path(@season, @game)
-  rescue ActiveRecord::RecordInvalid
-    render :action=>:edit
-  end
-
-  # DELETE /season/2007/games/1
-  def destroy
-    @game = @season.games.find params[:id]
-    @game.destroy
-    redirect_to season_games_path(@season)
-  end
-  
-  protected
-  def load_season
-    @season = @league.seasons.find_by_url params[:season_id]
+    @game = Game.includes(appearances: :player, starts: :player).find(params[:id])
   end
 end

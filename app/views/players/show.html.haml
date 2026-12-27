@@ -1,0 +1,60 @@
+- content_for :title, @player.name
+#Info
+  %h1= @player.name
+  - if @player.team
+    %h3= link_to @player.team.name, @player.team
+  %p
+    - { "Homepage" => @player.homepage, "Hometown" => @player.hometown, "Bats" => @player.bats, "Throws" => @player.throws, "Pitches" => @player.pitches }.compact_blank.each do |label, value|
+      = succeed ": #{value}" do
+        %strong= label
+      %br
+  = simple_format h(@player.bio) if @player.bio
+
+  - if @starts.any?
+    %h2 Hitting Stats
+    %table
+      %tr
+        - %w[ Date OPP AB H D T HR BB SO RBI OBP SLG AVG ].each do |heading|
+          %th= heading
+      - @starts.each do |start|
+        %tr
+          - if start.game
+            %td= link_to start.game.date.strftime("%m/%d"), start.game
+            %td= team_link start.opponent
+          - else
+            %td{ colspan: 2, title: "Worked out from the archived standings. The box scores for these games were lost." } Busch League
+          = render "players/batting", batter: start
+      %tr.total
+        %td{ colspan: 2 } Total
+        = render "players/batting", batter: @player
+
+  - if @appearances.any?
+    %h2 Pitching Stats
+    %table
+      %tr
+        - %w[ Date OPP IP R H BB K HR ERA WHIP ].each do |heading|
+          %th= heading
+      - @appearances.each do |appearance|
+        %tr
+          %td= link_to appearance.game.date.strftime("%m/%d"), appearance.game
+          %td= team_link appearance.opponent
+          = render "players/pitching", pitcher: appearance, ks: appearance.strike_outs, home_runs: appearance.home_runs
+      %tr.total
+        %td{ colspan: 2 } Total
+        = render "players/pitching", pitcher: @player, ks: @player.ks, home_runs: @player.home_runs_allowed
+
+#Comments
+  - if @player.photo
+    = image_tag @player.photo.image, id: "Avatar", alt: @player.name
+  - if @comments.any?
+    %h2 Comments
+    - @comments.each do |comment|
+      .comment
+        .avatar
+          = picture_of comment.sender if comment.sender.photo
+          = render "players/stats", player: comment.sender
+        %p
+          %strong= link_to comment.sender.name, comment.sender
+          %br
+          = "#{time_ago_in_words comment.created_at} ago"
+        = simple_format h(comment.body)

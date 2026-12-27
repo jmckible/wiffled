@@ -1,0 +1,25 @@
+/* wiffled.css is the 2007 stylesheet, untouched but for asset paths. Anything new goes here. */
+/* The 2007 doctype left no gap under the logo. With one, the logo overhangs the nav and shoves it right. */
+#Logo img { display: block; }
+
+.picture_row { clear: both; }
+.picture_row::after { content: ""; display: block; clear: both; }
+.picture_list { width: 155px; }
+.picture_list img, .leaders .picture img, .comment .avatar img, .attribution img { max-height: 100px; max-width: 100px; }
+
+.closed { border: 0; margin: 0; opacity: 0.6; padding: 0; }
+
+.gallery { display: flex; flex-wrap: wrap; gap: 1em; }
+.gallery img { display: block; height: 180px; }
+.sidebar_photo { width: 300px; }
+
+@media (max-width: 900px) {
+  .fixed_width, #Content, #Footer, #Navigation { box-sizing: border-box; width: 100%; }
+  #Navigation { height: auto; overflow: hidden; }
+  #Copy, #Info { border-right: 0; box-sizing: border-box; float: none; padding-right: 0; width: 100%; }
+  #Sidebar, #Comments { margin-left: 0; }
+  #Logo { width: auto; }
+  #Logo img { max-width: 60vw; }
+  #Content { overflow-x: auto; }
+  table.standings, table.stats, table.thread { width: 100%; }
+}

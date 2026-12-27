@@ -1,0 +1,685 @@
+---
+- id: 1
+  date: 2007-07-07
+  away_team_id: 8
+  home_team_id: 5
+  winning_pitcher_id: 40
+  losing_pitcher_id: 66
+  save_pitcher_id:
+  away_innings:
+  - 5
+  - 2
+  - 5
+  - 3
+  - 3
+  home_innings:
+  - 0
+  - 0
+  - 1
+  - 1
+  - 1
+- id: 2
+  date: 2007-07-07
+  away_team_id: 2
+  home_team_id: 5
+  winning_pitcher_id: 65
+  losing_pitcher_id: 66
+  save_pitcher_id:
+  away_innings:
+  - 5
+  - 5
+  - 5
+  - 4
+  - 4
+  home_innings:
+  - 0
+  - 0
+  - 3
+  - 5
+  - 0
+- id: 3
+  date: 2007-07-07
+  away_team_id: 9
+  home_team_id: 2
+  winning_pitcher_id: 47
+  losing_pitcher_id: 10
+  save_pitcher_id:
+  away_innings:
+  - 2
+  - 5
+  - 0
+  - 1
+  - 0
+  home_innings:
+  - 1
+  - 0
+  - 1
+  - 0
+  - 0
+- id: 4
+  date: 2007-07-07
+  away_team_id: 8
+  home_team_id: 9
+  winning_pitcher_id: 68
+  losing_pitcher_id: 40
+  save_pitcher_id:
+  away_innings:
+  - 0
+  - 2
+  - 1
+  - 0
+  - 1
+  home_innings:
+  - 0
+  - 0
+  - 1
+  - 5
+  - 0
+- id: 5
+  date: 2007-07-07
+  away_team_id: 11
+  home_team_id: 7
+  winning_pitcher_id: 19
+  losing_pitcher_id: 28
+  save_pitcher_id:
+  away_innings:
+  - 3
+  - 3
+  - 0
+  - 4
+  - 0
+  home_innings:
+  - 0
+  - 3
+  - 0
+  - 2
+  - 0
+- id: 6
+  date: 2007-07-07
+  away_team_id: 11
+  home_team_id: 1
+  winning_pitcher_id: 20
+  losing_pitcher_id: 19
+  save_pitcher_id:
+  away_innings:
+  - 1
+  - 1
+  - 4
+  - 0
+  - 0
+  home_innings:
+  - 5
+  - 0
+  - 2
+  - 3
+  - 0
+- id: 7
+  date: 2007-07-07
+  away_team_id: 7
+  home_team_id: 11
+  winning_pitcher_id: 19
+  losing_pitcher_id: 32
+  save_pitcher_id: 63
+  away_innings:
+  - 5
+  - 0
+  - 0
+  - 1
+  - 0
+  home_innings:
+  - 5
+  - 2
+  - 0
+  - 2
+  - 0
+- id: 8
+  date: 2007-07-07
+  away_team_id: 9
+  home_team_id: 8
+  winning_pitcher_id: 44
+  losing_pitcher_id: 42
+  save_pitcher_id:
+  away_innings:
+  - 4
+  - 5
+  - 4
+  - 1
+  - 0
+  home_innings:
+  - 0
+  - 2
+  - 1
+  - 0
+  - 0
+- id: 9
+  date: 2007-07-07
+  away_team_id: 4
+  home_team_id: 1
+  winning_pitcher_id: 67
+  losing_pitcher_id: 15
+  save_pitcher_id: 16
+  away_innings:
+  - 5
+  - 1
+  - 5
+  - 0
+  - 0
+  home_innings:
+  - 3
+  - 3
+  - 0
+  - 3
+  - 0
+- id: 10
+  date: 2007-07-07
+  away_team_id: 1
+  home_team_id: 4
+  winning_pitcher_id: 15
+  losing_pitcher_id: 67
+  save_pitcher_id: 13
+  away_innings:
+  - 5
+  - 3
+  - 0
+  - 0
+  - 0
+  home_innings:
+  - 0
+  - 0
+  - 3
+  - 1
+  - 1
+- id: 11
+  date: 2007-07-07
+  away_team_id: 7
+  home_team_id: 4
+  winning_pitcher_id: 28
+  losing_pitcher_id: 3
+  save_pitcher_id:
+  away_innings:
+  - 2
+  - 5
+  - 4
+  - 0
+  - 3
+  home_innings:
+  - 0
+  - 5
+  - 0
+  - 5
+  - 0
+- id: 12
+  date: 2007-07-21
+  away_team_id: 11
+  home_team_id: 4
+  winning_pitcher_id: 67
+  losing_pitcher_id: 63
+  save_pitcher_id:
+  away_innings:
+  - 5
+  - 0
+  - 0
+  - 0
+  - 1
+  home_innings:
+  - 2
+  - 4
+  - 0
+  - 0
+  - 1
+- id: 13
+  date: 2007-07-21
+  away_team_id: 4
+  home_team_id: 11
+  winning_pitcher_id: 63
+  losing_pitcher_id: 16
+  save_pitcher_id: 62
+  away_innings:
+  - 0
+  - 4
+  - 0
+  - 1
+  - 0
+  home_innings:
+  - 0
+  - 5
+  - 2
+  - 0
+  - 0
+- id: 14
+  date: 2007-07-21
+  away_team_id: 1
+  home_team_id: 7
+  winning_pitcher_id: 33
+  losing_pitcher_id: 13
+  save_pitcher_id:
+  away_innings:
+  - 0
+  - 5
+  - 0
+  - 0
+  - 0
+  home_innings:
+  - 0
+  - 0
+  - 5
+  - 0
+  - 4
+- id: 15
+  date: 2007-07-21
+  away_team_id: 7
+  home_team_id: 1
+  winning_pitcher_id: 15
+  losing_pitcher_id: 28
+  save_pitcher_id:
+  away_innings:
+  - 0
+  - 0
+  - 4
+  - 2
+  - 1
+  home_innings:
+  - 2
+  - 2
+  - 4
+  - 3
+  - 0
+- id: 16
+  date: 2007-07-21
+  away_team_id: 10
+  home_team_id: 3
+  winning_pitcher_id: 69
+  losing_pitcher_id: 26
+  save_pitcher_id:
+  away_innings:
+  - 5
+  - 5
+  - 5
+  - 5
+  - 5
+  home_innings:
+  - 1
+  - 1
+  - 1
+  - 0
+  - 0
+- id: 17
+  date: 2007-07-21
+  away_team_id: 9
+  home_team_id: 3
+  winning_pitcher_id: 44
+  losing_pitcher_id: 26
+  save_pitcher_id:
+  away_innings:
+  - 5
+  - 5
+  - 3
+  - 5
+  - 5
+  home_innings:
+  - 2
+  - 0
+  - 2
+  - 0
+  - 0
+- id: 18
+  date: 2007-07-21
+  away_team_id: 9
+  home_team_id: 11
+  winning_pitcher_id: 47
+  losing_pitcher_id: 62
+  save_pitcher_id:
+  away_innings:
+  - 0
+  - 5
+  - 3
+  - 2
+  - 5
+  home_innings:
+  - 0
+  - 4
+  - 1
+  - 0
+  - 3
+- id: 19
+  date: 2007-07-21
+  away_team_id: 5
+  home_team_id: 9
+  winning_pitcher_id: 68
+  losing_pitcher_id: 23
+  save_pitcher_id:
+  away_innings:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  home_innings:
+  - 5
+  - 0
+  - 0
+  - 0
+  - 0
+- id: 20
+  date: 2007-07-21
+  away_team_id: 4
+  home_team_id: 7
+  winning_pitcher_id: 8
+  losing_pitcher_id: 32
+  save_pitcher_id:
+  away_innings:
+  - 0
+  - 3
+  - 2
+  - 1
+  - 5
+  home_innings:
+  - 1
+  - 0
+  - 0
+  - 0
+  - 2
+- id: 21
+  date: 2007-07-21
+  away_team_id: 10
+  home_team_id: 8
+  winning_pitcher_id: 69
+  losing_pitcher_id: 40
+  save_pitcher_id:
+  away_innings:
+  - 5
+  - 0
+  - 5
+  - 5
+  - 0
+  home_innings:
+  - 4
+  - 2
+  - 2
+  - 2
+  - 0
+- id: 22
+  date: 2007-07-21
+  away_team_id: 10
+  home_team_id: 2
+  winning_pitcher_id:
+  losing_pitcher_id: 10
+  save_pitcher_id:
+  away_innings:
+  - 5
+  - 5
+  - 2
+  - 0
+  - 0
+  home_innings:
+  - 0
+  - 4
+  - 4
+  - 1
+  - 2
+- id: 23
+  date: 2007-07-21
+  away_team_id: 9
+  home_team_id: 5
+  winning_pitcher_id: 47
+  losing_pitcher_id: 66
+  save_pitcher_id:
+  away_innings:
+  - 5
+  - 5
+  - 1
+  - 5
+  - 5
+  home_innings:
+  - 0
+  - 0
+  - 0
+  - 4
+  - 0
+- id: 24
+  date: 2007-08-04
+  away_team_id: 8
+  home_team_id: 7
+  winning_pitcher_id: 53
+  losing_pitcher_id: 33
+  save_pitcher_id:
+  away_innings:
+  - 5
+  - 0
+  - 3
+  - 3
+  - 8
+  home_innings:
+  - 5
+  - 4
+  - 0
+  - 5
+  - 0
+- id: 25
+  date: 2007-08-04
+  away_team_id: 4
+  home_team_id: 2
+  winning_pitcher_id: 3
+  losing_pitcher_id: 65
+  save_pitcher_id: 16
+  away_innings:
+  - 0
+  - 0
+  - 4
+  - 3
+  - 0
+  home_innings:
+  - 0
+  - 4
+  - 0
+  - 0
+  - 0
+- id: 26
+  date: 2007-08-04
+  away_team_id: 7
+  home_team_id: 9
+  winning_pitcher_id: 68
+  losing_pitcher_id: 72
+  save_pitcher_id:
+  away_innings:
+  - 2
+  - 5
+  - 0
+  - 1
+  - 0
+  home_innings:
+  - 0
+  - 0
+  - 4
+  - 0
+  - 7
+- id: 27
+  date: 2007-08-04
+  away_team_id: 11
+  home_team_id: 8
+  winning_pitcher_id: 64
+  losing_pitcher_id: 40
+  save_pitcher_id:
+  away_innings:
+  - 5
+  - 4
+  - 3
+  - 5
+  - 3
+  home_innings:
+  - 4
+  - 4
+  - 0
+  - 4
+  - 0
+- id: 28
+  date: 2007-08-04
+  away_team_id: 4
+  home_team_id: 9
+  winning_pitcher_id: 68
+  losing_pitcher_id: 8
+  save_pitcher_id:
+  away_innings:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 1
+  home_innings:
+  - 0
+  - 5
+  - 1
+  - 0
+  - 0
+- id: 29
+  date: 2007-08-04
+  away_team_id: 7
+  home_team_id: 11
+  winning_pitcher_id: 63
+  losing_pitcher_id: 72
+  save_pitcher_id:
+  away_innings:
+  - 5
+  - 0
+  - 0
+  - 0
+  - 4
+  home_innings:
+  - 5
+  - 0
+  - 0
+  - 0
+  - 5
+- id: 30
+  date: 2007-08-18
+  away_team_id: 9
+  home_team_id: 4
+  winning_pitcher_id: 68
+  losing_pitcher_id: 16
+  save_pitcher_id: 47
+  away_innings:
+  - 0
+  - 0
+  - 0
+  - 5
+  - 2
+  home_innings:
+  - 0
+  - 4
+  - 0
+  - 0
+  - 2
+- id: 31
+  date: 2007-08-18
+  away_team_id: 11
+  home_team_id: 4
+  winning_pitcher_id: 63
+  losing_pitcher_id: 8
+  save_pitcher_id:
+  away_innings:
+  - 3
+  - 4
+  - 4
+  - 4
+  - 3
+  home_innings:
+  - 0
+  - 1
+  - 0
+  - 1
+  - 0
+- id: 32
+  date: 2007-08-18
+  away_team_id: 11
+  home_team_id: 2
+  winning_pitcher_id: 31
+  losing_pitcher_id: 64
+  save_pitcher_id: 1
+  away_innings:
+  - 0
+  - 2
+  - 2
+  - 0
+  - 1
+  home_innings:
+  - 0
+  - 2
+  - 4
+  - 5
+  - 0
+- id: 33
+  date: 2007-08-18
+  away_team_id: 2
+  home_team_id: 8
+  winning_pitcher_id: 53
+  losing_pitcher_id: 1
+  save_pitcher_id: 53
+  away_innings:
+  - 5
+  - 5
+  - 0
+  - 0
+  - 2
+  home_innings:
+  - 5
+  - 5
+  - 3
+  - 0
+  - 0
+- id: 34
+  date: 2007-08-25
+  away_team_id: 8
+  home_team_id: 9
+  winning_pitcher_id: 44
+  losing_pitcher_id: 40
+  save_pitcher_id: 48
+  away_innings:
+  - 0
+  - 5
+  - 0
+  - 2
+  - 0
+  home_innings:
+  - 0
+  - 4
+  - 3
+  - 3
+  - 0
+- id: 35
+  date: 2007-08-25
+  away_team_id: 4
+  home_team_id: 11
+  winning_pitcher_id: 16
+  losing_pitcher_id: 62
+  save_pitcher_id:
+  away_innings:
+  - 1
+  - 5
+  - 5
+  - 2
+  - 0
+  home_innings:
+  - 2
+  - 0
+  - 5
+  - 0
+  - 0
+- id: 36
+  date: 2007-08-25
+  away_team_id: 4
+  home_team_id: 9
+  winning_pitcher_id: 67
+  losing_pitcher_id: 47
+  save_pitcher_id:
+  away_innings:
+  - 0
+  - 5
+  - 3
+  - 1
+  - 2
+  home_innings:
+  - 5
+  - 2
+  - 0
+  - 2
+  - 0

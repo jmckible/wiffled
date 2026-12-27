@@ -1,0 +1,14 @@
+%h3= title
+%table.standings
+  %tr
+    %th Player
+    %th Team
+    - columns.each_key do |heading|
+      %th= heading
+  - players.each do |player|
+    %tr
+      %td= link_to player.name, player
+      %td= team_link player.team
+      - columns.each_value do |stat|
+        - value = player.public_send(stat)
+        %td= value.is_a?(Float) ? rate(value) : value

@@ -1,0 +1,9 @@
+- content_for :title, "Players"
+%h1 Players
+- @players.each_slice(4) do |group|
+  .picture_row
+    - group.each do |player|
+      .picture_list
+        %h3= link_to player.name, player
+        %div= player.team ? link_to(player.team.name, player.team) : "Free Agent"
+        = picture_of player

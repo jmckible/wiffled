@@ -1,0 +1,73 @@
+---
+- id: 1
+  name: Breakfast Champions
+  abbreviation: BC
+  division_id: 2
+  owner_id: 14
+  bio: A collection of all-star wiffleball players from Bow High School, the Breakfast Champions are here to destroy the competition.  Each member keeps their game tight by practicing every week and updating their pitching arsenal.  They are ceratainly a team to watch out for.
+- id: 2
+  name: Mammoth
+  abbreviation: MAM
+  division_id: 1
+  owner_id: 1
+  bio: |-
+    Mammoth is named after the fierce beasts who once lazily roamed the countryside of New Hampshire.  Nearly unstoppable, these majestic animals were impervious to all attack.
+
+    While mammoths are commonly believed to be extinct, they are only waiting for the right time to return.  Until that magic hour, their spirit lives on with team Mammoth.
+- id: 3
+  name: Team America
+  abbreviation: TA
+  division_id: 1
+  owner_id: 11
+  bio: TEAM AMERICA. FUCK YEAH!Enough said.
+- id: 4
+  name: The Screwdrivers
+  abbreviation: SD
+  division_id: 2
+  owner_id: 16
+  bio: |-
+    Don't SCREW with us!!!  We will DRIVE you right out of the park!
+
+    get it?
+- id: 5
+  name: The Dominators
+  abbreviation: DOM
+  division_id: 1
+  owner_id: 24
+  bio: Blood doping, performance-enhancing drugs...we'll do anything to WIN!
+- id: 6
+  name: Busch League
+  abbreviation:
+  division_id:
+  owner_id: 19
+  bio:
+- id: 7
+  name: Wizards of Wiffle
+  abbreviation: WOW
+  division_id: 2
+  owner_id: 32
+  bio: Domination
+- id: 8
+  name: The Deadsox
+  abbreviation: DS
+  division_id: 1
+  owner_id:
+  bio:
+- id: 9
+  name: Upper Deck
+  abbreviation: UD
+  division_id: 1
+  owner_id:
+  bio:
+- id: 10
+  name: Dollar Menu
+  abbreviation: DM
+  division_id: 2
+  owner_id:
+  bio:
+- id: 11
+  name: We Got Game
+  abbreviation: WGG
+  division_id: 2
+  owner_id:
+  bio:

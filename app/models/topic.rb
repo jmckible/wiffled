@@ -1,11 +1,7 @@
-class Topic < ActiveRecord::Base
-  cattr_reader :per_page
-  @@per_page = 20
-  
-  has_many :messages, :order=>:created_at
-  
-  belongs_to :player
-  belongs_to :last_replier, :class_name=>'Player', :foreign_key=>:replied_by
-  
-  validates_presence_of :player, :title
+# A topic with no messages is one whose title survived in an index page but whose thread was never archived.
+class Topic < ApplicationRecord
+  belongs_to :last_replier, class_name: "Player", optional: true
+  belongs_to :player, optional: true
+
+  has_many :messages, -> { order(:id) }
 end

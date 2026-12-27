@@ -1,0 +1,7 @@
+- content_for :title, "Announcements"
+%h1 League Announcements
+%ul.clean
+  - @announcements.each do |announcement|
+    %li
+      = "#{announcement.created_at.strftime("%B %e")} -"
+      = link_to announcement.title, announcement
